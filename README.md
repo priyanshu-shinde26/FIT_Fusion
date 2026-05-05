@@ -11,7 +11,6 @@
 | **Profile** | User stats, achievements, fitness goal, and profile management |
 
 <div align="center">
-
 <img src="docs/screenshots/dashboard.png" width="220" alt="Dashboard Screenshot" />
 <img src="docs/screenshots/fitness.png" width="220" alt="Fitness Screenshot" />
 <img src="docs/screenshots/events.png" width="220" alt="Events Screenshot" />
@@ -42,7 +41,7 @@ The repository layout follows a feature-driven architecture:
 ## 📦 Key Dependencies
 
 - provider — app state management
-- irebase_core, irebase_auth, irebase_database, irebase_storage
+-Firebase_core, Firebase_auth, Firebase_database, Firebase_storage
 - hive, hive_flutter, shared_preferences
 - go_router, http, lottie, shimmer
 - l_chart, cached_network_image, google_fonts
@@ -59,20 +58,20 @@ The repository layout follows a feature-driven architecture:
 
 ### Step 1: Clone repo
 
-`ash
+`Bash
 git clone <your-repo-url>
 cd FitFusion
 `
 
 ### Step 2: Install dependencies
 
-`ash
+`Bash
 flutter pub get
 `
 
 ### Step 3: Run app
 
-`ash
+`Bash
 flutter run
 `
 
@@ -80,28 +79,17 @@ flutter run
 
 If you want full Firebase auth and profile functionality:
 
-`ash
+`Bash
 dart pub global activate flutterfire_cli
 flutterfire configure
 `
 
 Add the generated platform files:
-- ndroid/app/google-services.json
+- Bndroid/app/google-services.json
 - ios/Runner/GoogleService-Info.plist
 
 > The app can still launch without Firebase if the configuration is missing, but some profile and database features will not work.
 
-## 🗂 Firestore & Data Model
-
-Suggested collections and structure for future backend support:
-
-`	ext
-/users/{uid}
-  email, displayName, totalWorkouts, totalCalories, streak, createdAt
-/events/{eventId}
-  title, category, date, location, seatsAvailable
-/registrations/{registrationId}
-  userId, eventId, registeredAt
 `
 
 ## ✨ Why This Repo Should Be Merged
@@ -131,6 +119,3 @@ Then the gallery above will render directly in GitHub.
 4. Push: git push origin feature/<name>
 5. Open a pull request
 
-## 📄 License
-
-MIT License
